@@ -88,4 +88,9 @@ Ich poste regelmäßig zu diesem Projekt auf:
 **Kein Glanz. Nur Code, Haltung und der Versuch, es besser zu machen.**
 
 ---
+## 📚 Weitere Seiten im Wiki
 
+- [📝 Editor-Details](./Editor)
+- [🔄 Bridge & Kommunikation](./Bridge)
+- [📆 Changelog & Fortschritt](./Changelog)
+- [🐞 Fehler & Lösungen](./Fehler-und-Lösungen)
